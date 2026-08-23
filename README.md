@@ -1,6 +1,6 @@
 # Password strength checker
 
-A Python tool built with Streamlit to evaluate password strength using Regex and common cidtionary check with a clean web interface
+A Python tool built with Streamlit to evaluate password strength using RegEx and common cidtionary check with a clean web interface
 
 ## Features
 - **Interactive Web UI:** Clean, user-friendly interface powered by Streamlit
@@ -19,6 +19,7 @@ A Python tool built with Streamlit to evaluate password strength using Regex and
 3. Install the required dependency:
    ```bash
    pip install streamlit
+```
 
 ## Usage
 Run the Streamlit application using the command below:

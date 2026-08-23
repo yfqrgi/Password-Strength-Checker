@@ -97,4 +97,4 @@ if user_password:
     if result["feedback"]:
         st.subheader("Suggestion to improve")
         for tip in result['feedback']:
-            st.write(f"-{tip}")
+            st.write(f"- {tip}")
