@@ -1,6 +1,6 @@
 # Password strength checker
 
-A Python tool built with Streamlit to evaluate password strength using RegEx and common cidtionary check with a clean web interface
+A Python tool built with Streamlit to evaluate password strength using RegEx and common dictionary check with a clean web interface
 
 ## Features
 - **Interactive Web UI:** Clean, user-friendly interface powered by Streamlit
